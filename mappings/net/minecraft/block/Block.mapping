@@ -109,7 +109,7 @@ CLASS net/minecraft/class_17 net/minecraft/block/Block
 	FIELD field_1928 DEFAULT_SOUND_GROUP Lnet/minecraft/class_475;
 	FIELD field_1929 WOOD_SOUND_GROUP Lnet/minecraft/class_475;
 	FIELD field_1930 GRAVEL_SOUND_GROUP Lnet/minecraft/class_475;
-	FIELD field_1931 DIRT_SOUND_GROUP Lnet/minecraft/class_475;
+	FIELD field_1931 GRASS_SOUND_GROUP Lnet/minecraft/class_475;
 	FIELD field_1932 STONE_SOUND_GROUP Lnet/minecraft/class_475;
 	FIELD field_1933 METAL_SOUND_GROUP Lnet/minecraft/class_475;
 	FIELD field_1934 GLASS_SOUND_GROUP Lnet/minecraft/class_475;

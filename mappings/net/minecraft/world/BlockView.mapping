@@ -21,8 +21,7 @@ CLASS net/minecraft/class_14 net/minecraft/world/BlockView
 		ARG 3 z
 	METHOD method_1781 ()Lnet/minecraft/class_519;
 		COMMENT getBiomeSource
-	METHOD method_1782 (III)F
-		COMMENT getLuminance
+	METHOD method_1782 getLuminance (III)F
 		ARG 1 x
 		ARG 2 y
 		ARG 3 z
